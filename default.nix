@@ -1,0 +1,34 @@
+{ pkgs ? import <nixpkgs> {}, ... }:
+
+let
+  userSecrets = import ./userSecrets.nix;
+in
+  pkgs.stdenv.mkDerivation({
+    name = "kobee-cv";
+    src = ./.;
+
+    buildInputs = with pkgs; [ 
+      (texlive.combine {
+        inherit (texlive)
+          scheme-medium
+          fontawesome
+          geometry
+          hyperref
+          moresize
+          raleway;
+      })
+    ];
+
+    buildPhase = ''
+      # See: https://tex.stackexchange.com/questions/496275/texlive-2019-lualatex-doesnt-compile-document
+      # Without export, lualatex fails silently, with exit code '0'
+      export TEXMFVAR=$(pwd)
+      lualatex -interaction=nonstopmode kobee-cv.tex
+    '';
+
+    installPhase = ''
+      mkdir -p $out
+      cp kobee-cv.log $out
+      cp kobee-cv.pdf $out
+    '';
+  } // userSecrets)
