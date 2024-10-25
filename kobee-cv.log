@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.17.0 (TeX Live 2023/Fedora 40)  (format=lualatex 2024.5.24)  24 MAY 2024 10:30
+This is LuaHBTeX, Version 1.17.0 (TeX Live 2023/Fedora 40)  (format=lualatex 2024.8.19)  25 OCT 2024 22:10
  restricted system commands enabled.
 **kobee-cv.tex
 (./kobee-cv.tex
@@ -1177,17 +1177,11 @@ Underfull \hbox (badness 10000) in paragraph at lines 127--128
  []
 
 LaTeX Font Info:    Font shape `TU/Raleway(0)/m/n' will be
-(Font)              scaled to size 7.0pt on input line 140.
+(Font)              scaled to size 7.0pt on input line 144.
 LaTeX Font Info:    Font shape `TU/Raleway(0)/b/n' will be
-(Font)              scaled to size 7.0pt on input line 140.
+(Font)              scaled to size 7.0pt on input line 144.
 
-Underfull \hbox (badness 10000) in paragraph at lines 157--157
-\TU/lmtt/m/n/9 Welding of the fibre optics \TU/Raleway(0)/m/n/9 / \TU/lmtt/m/n/
-9 Configuring network devices \TU/Raleway(0)/m/n/9 / \TU/lmtt/m/n/9 Setting up
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 157--157
+Underfull \hbox (badness 10000) in paragraph at lines 144--144
 
  []
 
@@ -1197,33 +1191,29 @@ Underfull \hbox (badness 10000) in paragraph at lines 157--157
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 164--165
+Underfull \hbox (badness 10000) in paragraph at lines 173--173
+\TU/lmtt/m/n/9 Welding of fibre optics \TU/Raleway(0)/m/n/9 / \TU/lmtt/m/n/9 Con
+figuring network devices \TU/Raleway(0)/m/n/9 / \TU/lmtt/m/n/9 Setting up
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 173--173
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 178--179
+Underfull \hbox (badness 10000) in paragraph at lines 180--181
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 187--188
-
+Underfull \hbox (badness 3000) in paragraph at lines 207--210
+\TU/Raleway(0)/m/n/9 Utilized An-si-ble for con-fig-u-ra-tion
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 198--199
-
- []
-
-
-Underfull \hbox (badness 1888) in paragraph at lines 200--203
-[]\TU/Raleway(0)/m/n/9 I de-vel-oped an au-to-mated en-vi-
- []
-
-
-Underfull \hbox (badness 2401) in paragraph at lines 200--203
-\TU/Raleway(0)/m/n/9 tu-al-iza-tion, as well as Bash and
+Underfull \hbox (badness 3158) in paragraph at lines 207--210
+\TU/Raleway(0)/m/n/9 man-age-ment, Va-grant for vir-tual
  []
 
 [1
@@ -1240,8 +1230,7 @@ Here is how much of LuaTeX's memory you used:
  443 words of node memory still in use:
    3 hlist, 1 vlist, 1 rule, 2 glue, 3 kern, 1 glyph, 5 attribute, 54 glue_spec,
  5 attribute_list, 2 write nodes
-   avail lists: 1:1,2:1274,3:802,4:544,5:1254,6:107,7:8469,8:1,9:1011,10:21,11:5
-86
+   avail lists: 1:1,2:1314,3:794,4:502,5:1208,6:97,7:8349,8:1,9:986,10:5,11:578
  45953 multiletter control sequences out of 65536+600000
  70 fonts using 6078855 bytes
  115i,8n,125p,446b,708s stack positions out of 10000i,1000n,20000p,200000b,200000s
@@ -1250,7 +1239,7 @@ r/share/texlive/texmf-dist/fonts/opentype/public/fontawesome/FontAwesome.otf></u
 sr/share/texlive/texmf-dist/fonts/opentype/impallari/raleway/Raleway-Bold.otf></
 usr/share/texlive/texmf-dist/fonts/opentype/impallari/raleway/Raleway-Regular.ot
 f>
-Output written on kobee-cv.pdf (2 pages, 77051 bytes).
+Output written on kobee-cv.pdf (2 pages, 78276 bytes).
 
 PDF statistics: 56 PDF objects out of 1000 (max. 8388607)
  37 compressed objects within 1 object stream
