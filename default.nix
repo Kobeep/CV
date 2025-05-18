@@ -4,10 +4,10 @@ let
   userSecrets = import ./userSecrets.nix;
 in
   pkgs.stdenv.mkDerivation({
-    name = "kobee-cv";
+    name = "Jakub_Pospieszny_CV";
     src = ./.;
 
-    buildInputs = with pkgs; [ 
+    buildInputs = with pkgs; [
       (texlive.combine {
         inherit (texlive)
           scheme-medium

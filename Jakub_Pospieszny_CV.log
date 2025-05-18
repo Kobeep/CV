@@ -1,7 +1,7 @@
-This is LuaHBTeX, Version 1.17.0 (TeX Live 2023/Fedora 40)  (format=lualatex 2024.8.19)  25 OCT 2024 22:10
+This is LuaHBTeX, Version 1.17.0 (TeX Live 2023/Fedora 40)  (format=lualatex 2025.4.8)  18 MAY 2025 21:19
  restricted system commands enabled.
-**kobee-cv.tex
-(./kobee-cv.tex
+**Jakub_Pospieszny_CV.tex
+(./Jakub_Pospieszny_CV.tex
 LaTeX2e <2022-11-01> patch level 1
 Lua module: luaotfload 2022-10-03 3.23 Lua based OpenType font support
 Lua module: lualibs 2022-10-04 2.75 ConTeXt Lua standard libraries.
@@ -961,8 +961,9 @@ Package: longtable 2021-09-01 v4.17 Multi-page Table package (DPC)
 ))
 LaTeX Font Info:    Font shape `TU/Raleway(0)/m/n' will be
 (Font)              scaled to size 9.0pt on input line 26.
- (./kobee-cv.aux)
-\openout1 = kobee-cv.aux
+
+(./Jakub_Pospieszny_CV.aux)
+\openout1 = Jakub_Pospieszny_CV.aux
 
 LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 26.
 LaTeX Font Info:    ... okay on input line 26.
@@ -975,6 +976,7 @@ LaTeX Font Info:    ... okay on input line 26.
 LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 26.
 LaTeX Font Info:    Trying to load font information for TS1+cmr on input line 2
 6.
+
 (/usr/share/texlive/texmf-dist/tex/latex/base/ts1cmr.fd
 File: ts1cmr.fd 2022/07/10 v2.5l Standard LaTeX font definitions
 )
@@ -990,11 +992,11 @@ LaTeX Font Info:    ... okay on input line 26.
 LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 26.
 LaTeX Font Info:    ... okay on input line 26.
 Package hyperref Info: Link coloring OFF on input line 26.
- (./kobee-cv.out)
-(./kobee-cv.out)
+
+(./Jakub_Pospieszny_CV.out) (./Jakub_Pospieszny_CV.out)
 \@outlinefile=\write4
 
-\openout4 = kobee-cv.out
+\openout4 = Jakub_Pospieszny_CV.out
 
 *geometry* driver: auto-detecting
 *geometry* detected driver: luatex
@@ -1114,135 +1116,1027 @@ LaTeX Font Info:    Font shape `TU/Raleway(0)/m/n' will be
 LaTeX Font Info:    Font shape `TU/Raleway(0)/b/n' will be
 (Font)              scaled to size 29.86pt on input line 35.
 LaTeX Font Info:    Font shape `TU/Raleway(0)/m/n' will be
-(Font)              scaled to size 10.0pt on input line 45.
+(Font)              scaled to size 10.0pt on input line 47.
 LaTeX Font Info:    External font `cmex7' loaded for size
-(Font)              <6> on input line 45.
+(Font)              <6> on input line 47.
 LaTeX Font Info:    External font `cmex7' loaded for size
-(Font)              <5> on input line 45.
+(Font)              <5> on input line 47.
 
-Underfull \hbox (badness 10000) in paragraph at lines 45--50
+Underfull \hbox (badness 10000) in paragraph at lines 47--52
 
  []
 
 <./img.png, id=10, 195.73125pt x 252.945pt>
 File: ./img.png Graphic file (type png)
 <use ./img.png>
-Package luatex.def Info: ./img.png  used on input line 54.
+Package luatex.def Info: ./img.png  used on input line 56.
 (luatex.def)             Requested size: 97.86537pt x 126.47218pt.
 
-Overfull \hbox (25.3138pt too wide) in paragraph at lines 54--55
+Overfull \hbox (25.3138pt too wide) in paragraph at lines 56--57
 [][] 
  []
 
 LaTeX Font Info:    Font shape `TU/Raleway(0)/b/n' will be
-(Font)              scaled to size 9.0pt on input line 65.
+(Font)              scaled to size 9.0pt on input line 67.
 
-Underfull \hbox (badness 10000) in paragraph at lines 65--66
+Underfull \hbox (badness 10000) in paragraph at lines 67--68
 
  []
 
 
-Underfull \hbox (badness 1496) in paragraph at lines 70--73
+Underfull \hbox (badness 1496) in paragraph at lines 72--75
 \TU/Raleway(0)/m/n/9 dent at Mar-itime Uni-ver-sity in Gdy-nia, con-
  []
 
 
-Underfull \hbox (badness 5147) in paragraph at lines 70--73
+Underfull \hbox (badness 5147) in paragraph at lines 72--75
 \TU/Raleway(0)/m/n/9 stantly ex-pand-ing my skillset in com-puter
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 95--96
+Underfull \hbox (badness 10000) in paragraph at lines 99--100
 
  []
 
 
-Underfull \hbox (badness 7685) in paragraph at lines 97--98
+Underfull \hbox (badness 7685) in paragraph at lines 101--102
 []\TU/Raleway(0)/m/n/9 Shar-ing is Car-ing - Knowl-edge
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 104--105
+Underfull \hbox (badness 10000) in paragraph at lines 108--109
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 113--114
+Underfull \hbox (badness 10000) in paragraph at lines 117--118
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 127--128
+Underfull \hbox (badness 10000) in paragraph at lines 131--132
 
  []
 
 LaTeX Font Info:    Font shape `TU/Raleway(0)/m/n' will be
-(Font)              scaled to size 7.0pt on input line 144.
+(Font)              scaled to size 7.0pt on input line 149.
 LaTeX Font Info:    Font shape `TU/Raleway(0)/b/n' will be
-(Font)              scaled to size 7.0pt on input line 144.
+(Font)              scaled to size 7.0pt on input line 149.
+! Missing } inserted.
+<inserted text> 
+}
+l.149 	  }
+        
+I've put in what seems to be necessary to fix
+the current column of the current alignment.
+Try to go on, since this might almost work.
 
-Underfull \hbox (badness 10000) in paragraph at lines 144--144
+! Extra }, or forgotten \endgroup.
+<template> \unskip \hfil }
+               \hskip \tabcolsep \endtemplate 
+l.149 	  }
+        
+I've deleted a group-closing symbol because it seems to be
+spurious, as in `$x}$'. But perhaps the } is legitimate and
+you forgot something else, as in `\hbox{$x}'. In such cases
+the way to recover is to insert both the forgotten and the
+deleted material, e.g., by typing `I$}'.
 
- []
+! Missing \endgroup inserted.
+<inserted text> 
+\endgroup 
+l.149 	  }
+        
+I've inserted something that you may have forgotten.
+(See the <inserted text> above.)
+With luck, this will get me unwedged. But if you
+really didn't forget anything, try typing `2' now; then
+my insertion and my current dilemma will both disappear.
 
+! Missing } inserted.
+<inserted text> 
+}
+l.149 	  }
+        
+I've inserted something that you may have forgotten.
+(See the <inserted text> above.)
+With luck, this will get me unwedged. But if you
+really didn't forget anything, try typing `2' now; then
+my insertion and my current dilemma will both disappear.
 
-Underfull \hbox (badness 10000) in paragraph at lines 157--157
+! Missing \endgroup inserted.
+<inserted text> 
+\endgroup 
+l.149 	  }
+        
+I've inserted something that you may have forgotten.
+(See the <inserted text> above.)
+With luck, this will get me unwedged. But if you
+really didn't forget anything, try typing `2' now; then
+my insertion and my current dilemma will both disappear.
 
- []
+! Missing } inserted.
+<inserted text> 
+}
+l.149 	  }
+        
+I've inserted something that you may have forgotten.
+(See the <inserted text> above.)
+With luck, this will get me unwedged. But if you
+really didn't forget anything, try typing `2' now; then
+my insertion and my current dilemma will both disappear.
 
+! Extra alignment tab has been changed to \cr.
+<recently read> \endtemplate 
+             
+l.149 	  }
+        
+You have given more \span or & marks than there were
+in the preamble to the \halign or \valign now in progress.
+So I'll assume that you meant to type \cr instead.
 
-Underfull \hbox (badness 10000) in paragraph at lines 173--173
-\TU/lmtt/m/n/9 Welding of fibre optics \TU/Raleway(0)/m/n/9 / \TU/lmtt/m/n/9 Con
-figuring network devices \TU/Raleway(0)/m/n/9 / \TU/lmtt/m/n/9 Setting up
- []
+! Missing } inserted.
+<inserted text> 
+}
+l.149 	  }
+        
+I've inserted something that you may have forgotten.
+(See the <inserted text> above.)
+With luck, this will get me unwedged. But if you
+really didn't forget anything, try typing `2' now; then
+my insertion and my current dilemma will both disappear.
 
+! Missing \cr inserted.
+<inserted text> 
+\cr 
+l.149 	  }
+        
+I'm guessing that you meant to end an alignment here.
 
-Underfull \hbox (badness 10000) in paragraph at lines 173--173
+! Missing \cr inserted.
+<inserted text> 
+\cr 
+l.149 	  }
+        
+I'm guessing that you meant to end an alignment here.
 
- []
+! Misplaced \cr.
+<inserted text> \cr 
+    
+l.149 	  }
+        
+I can't figure out why you would want to use a tab mark
+or \cr or \span just now. If something like a right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
 
+! Missing \cr inserted.
+<inserted text> 
+\cr 
+l.149 	  }
+        
+I'm guessing that you meant to end an alignment here.
 
-Underfull \hbox (badness 10000) in paragraph at lines 180--181
+! Misplaced \cr.
+<inserted text> \cr 
+    
+l.149 	  }
+        
+I can't figure out why you would want to use a tab mark
+or \cr or \span just now. If something like a right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
 
- []
+! Missing \cr inserted.
+<inserted text> 
+\cr 
+l.149 	  }
+        
+I'm guessing that you meant to end an alignment here.
 
+! Misplaced \cr.
+<inserted text> \cr 
+    
+l.149 	  }
+        
+I can't figure out why you would want to use a tab mark
+or \cr or \span just now. If something like a right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
 
-Underfull \hbox (badness 3000) in paragraph at lines 207--210
-\TU/Raleway(0)/m/n/9 Utilized An-si-ble for con-fig-u-ra-tion
- []
+! Missing \cr inserted.
+<inserted text> 
+\cr 
+l.149 	  }
+        
+I'm guessing that you meant to end an alignment here.
 
+! Misplaced \cr.
+<inserted text> \cr 
+    
+l.149 	  }
+        
+I can't figure out why you would want to use a tab mark
+or \cr or \span just now. If something like a right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
 
-Underfull \hbox (badness 3158) in paragraph at lines 207--210
-\TU/Raleway(0)/m/n/9 man-age-ment, Va-grant for vir-tual
- []
+! Missing \cr inserted.
+<inserted text> 
+\cr 
+l.149 	  }
+        
+I'm guessing that you meant to end an alignment here.
 
-[1
+! Misplaced \cr.
+<inserted text> \cr 
+    
+l.149 	  }
+        
+I can't figure out why you would want to use a tab mark
+or \cr or \span just now. If something like a right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
 
-{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}<./img.png>] [2]
-(./kobee-cv.aux)
-Package rerunfilecheck Info: File `kobee-cv.out' has not changed.
-(rerunfilecheck)             Checksum: D41D8CD98F00B204E9800998ECF8427E;0.
-)
+! Missing \cr inserted.
+<inserted text> 
+\cr 
+l.149 	  }
+        
+I'm guessing that you meant to end an alignment here.
+
+! Misplaced \cr.
+<inserted text> \cr 
+    
+l.149 	  }
+        
+I can't figure out why you would want to use a tab mark
+or \cr or \span just now. If something like a right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+! Missing \cr inserted.
+<inserted text> 
+\cr 
+l.149 	  }
+        
+I'm guessing that you meant to end an alignment here.
+
+! Misplaced \cr.
+<inserted text> \cr 
+    
+l.149 	  }
+        
+I can't figure out why you would want to use a tab mark
+or \cr or \span just now. If something like a right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+! Missing \cr inserted.
+<inserted text> 
+\cr 
+l.149 	  }
+        
+I'm guessing that you meant to end an alignment here.
+
+! Misplaced \cr.
+<inserted text> \cr 
+    
+l.149 	  }
+        
+I can't figure out why you would want to use a tab mark
+or \cr or \span just now. If something like a right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+! Missing \cr inserted.
+<inserted text> 
+\cr 
+l.149 	  }
+        
+I'm guessing that you meant to end an alignment here.
+
+! Misplaced \cr.
+<inserted text> \cr 
+    
+l.149 	  }
+        
+I can't figure out why you would want to use a tab mark
+or \cr or \span just now. If something like a right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+! Missing \cr inserted.
+<inserted text> 
+\cr 
+l.149 	  }
+        
+I'm guessing that you meant to end an alignment here.
+
+! Misplaced \cr.
+<inserted text> \cr 
+    
+l.149 	  }
+        
+I can't figure out why you would want to use a tab mark
+or \cr or \span just now. If something like a right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+! Missing \cr inserted.
+<inserted text> 
+\cr 
+l.149 	  }
+        
+I'm guessing that you meant to end an alignment here.
+
+! Misplaced \cr.
+<inserted text> \cr 
+    
+l.149 	  }
+        
+I can't figure out why you would want to use a tab mark
+or \cr or \span just now. If something like a right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+! Missing \cr inserted.
+<inserted text> 
+\cr 
+l.149 	  }
+        
+I'm guessing that you meant to end an alignment here.
+
+! Misplaced \cr.
+<inserted text> \cr 
+    
+l.149 	  }
+        
+I can't figure out why you would want to use a tab mark
+or \cr or \span just now. If something like a right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+! Missing \cr inserted.
+<inserted text> 
+\cr 
+l.149 	  }
+        
+I'm guessing that you meant to end an alignment here.
+
+! Misplaced \cr.
+<inserted text> \cr 
+    
+l.149 	  }
+        
+I can't figure out why you would want to use a tab mark
+or \cr or \span just now. If something like a right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+! Missing \cr inserted.
+<inserted text> 
+\cr 
+l.149 	  }
+        
+I'm guessing that you meant to end an alignment here.
+
+! Misplaced \cr.
+<inserted text> \cr 
+    
+l.149 	  }
+        
+I can't figure out why you would want to use a tab mark
+or \cr or \span just now. If something like a right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+! Missing \cr inserted.
+<inserted text> 
+\cr 
+l.149 	  }
+        
+I'm guessing that you meant to end an alignment here.
+
+! Misplaced \cr.
+<inserted text> \cr 
+    
+l.149 	  }
+        
+I can't figure out why you would want to use a tab mark
+or \cr or \span just now. If something like a right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+! Missing \cr inserted.
+<inserted text> 
+\cr 
+l.149 	  }
+        
+I'm guessing that you meant to end an alignment here.
+
+! Misplaced \cr.
+<inserted text> \cr 
+    
+l.149 	  }
+        
+I can't figure out why you would want to use a tab mark
+or \cr or \span just now. If something like a right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+! Missing \cr inserted.
+<inserted text> 
+\cr 
+l.149 	  }
+        
+I'm guessing that you meant to end an alignment here.
+
+! Misplaced \cr.
+<inserted text> \cr 
+    
+l.149 	  }
+        
+I can't figure out why you would want to use a tab mark
+or \cr or \span just now. If something like a right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+! Missing \cr inserted.
+<inserted text> 
+\cr 
+l.149 	  }
+        
+I'm guessing that you meant to end an alignment here.
+
+! Misplaced \cr.
+<inserted text> \cr 
+    
+l.149 	  }
+        
+I can't figure out why you would want to use a tab mark
+or \cr or \span just now. If something like a right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+! Missing \cr inserted.
+<inserted text> 
+\cr 
+l.149 	  }
+        
+I'm guessing that you meant to end an alignment here.
+
+! Misplaced \cr.
+<inserted text> \cr 
+    
+l.149 	  }
+        
+I can't figure out why you would want to use a tab mark
+or \cr or \span just now. If something like a right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+! Missing \cr inserted.
+<inserted text> 
+\cr 
+l.149 	  }
+        
+I'm guessing that you meant to end an alignment here.
+
+! Misplaced \cr.
+<inserted text> \cr 
+    
+l.149 	  }
+        
+I can't figure out why you would want to use a tab mark
+or \cr or \span just now. If something like a right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+! Missing \cr inserted.
+<inserted text> 
+\cr 
+l.149 	  }
+        
+I'm guessing that you meant to end an alignment here.
+
+! Misplaced \cr.
+<inserted text> \cr 
+    
+l.149 	  }
+        
+I can't figure out why you would want to use a tab mark
+or \cr or \span just now. If something like a right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+! Missing \cr inserted.
+<inserted text> 
+\cr 
+l.149 	  }
+        
+I'm guessing that you meant to end an alignment here.
+
+! Misplaced \cr.
+<inserted text> \cr 
+    
+l.149 	  }
+        
+I can't figure out why you would want to use a tab mark
+or \cr or \span just now. If something like a right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+! Missing \cr inserted.
+<inserted text> 
+\cr 
+l.149 	  }
+        
+I'm guessing that you meant to end an alignment here.
+
+! Misplaced \cr.
+<inserted text> \cr 
+    
+l.149 	  }
+        
+I can't figure out why you would want to use a tab mark
+or \cr or \span just now. If something like a right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+! Missing \cr inserted.
+<inserted text> 
+\cr 
+l.149 	  }
+        
+I'm guessing that you meant to end an alignment here.
+
+! Misplaced \cr.
+<inserted text> \cr 
+    
+l.149 	  }
+        
+I can't figure out why you would want to use a tab mark
+or \cr or \span just now. If something like a right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+! Missing \cr inserted.
+<inserted text> 
+\cr 
+l.149 	  }
+        
+I'm guessing that you meant to end an alignment here.
+
+! Misplaced \cr.
+<inserted text> \cr 
+    
+l.149 	  }
+        
+I can't figure out why you would want to use a tab mark
+or \cr or \span just now. If something like a right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+! Missing \cr inserted.
+<inserted text> 
+\cr 
+l.149 	  }
+        
+I'm guessing that you meant to end an alignment here.
+
+! Misplaced \cr.
+<inserted text> \cr 
+    
+l.149 	  }
+        
+I can't figure out why you would want to use a tab mark
+or \cr or \span just now. If something like a right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+! Missing \cr inserted.
+<inserted text> 
+\cr 
+l.149 	  }
+        
+I'm guessing that you meant to end an alignment here.
+
+! Misplaced \cr.
+<inserted text> \cr 
+    
+l.149 	  }
+        
+I can't figure out why you would want to use a tab mark
+or \cr or \span just now. If something like a right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+! Missing \cr inserted.
+<inserted text> 
+\cr 
+l.149 	  }
+        
+I'm guessing that you meant to end an alignment here.
+
+! Misplaced \cr.
+<inserted text> \cr 
+    
+l.149 	  }
+        
+I can't figure out why you would want to use a tab mark
+or \cr or \span just now. If something like a right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+! Missing \cr inserted.
+<inserted text> 
+\cr 
+l.149 	  }
+        
+I'm guessing that you meant to end an alignment here.
+
+! Misplaced \cr.
+<inserted text> \cr 
+    
+l.149 	  }
+        
+I can't figure out why you would want to use a tab mark
+or \cr or \span just now. If something like a right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+! Missing \cr inserted.
+<inserted text> 
+\cr 
+l.149 	  }
+        
+I'm guessing that you meant to end an alignment here.
+
+! Misplaced \cr.
+<inserted text> \cr 
+    
+l.149 	  }
+        
+I can't figure out why you would want to use a tab mark
+or \cr or \span just now. If something like a right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+! Missing \cr inserted.
+<inserted text> 
+\cr 
+l.149 	  }
+        
+I'm guessing that you meant to end an alignment here.
+
+! Misplaced \cr.
+<inserted text> \cr 
+    
+l.149 	  }
+        
+I can't figure out why you would want to use a tab mark
+or \cr or \span just now. If something like a right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+! Missing \cr inserted.
+<inserted text> 
+\cr 
+l.149 	  }
+        
+I'm guessing that you meant to end an alignment here.
+
+! Misplaced \cr.
+<inserted text> \cr 
+    
+l.149 	  }
+        
+I can't figure out why you would want to use a tab mark
+or \cr or \span just now. If something like a right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+! Missing \cr inserted.
+<inserted text> 
+\cr 
+l.149 	  }
+        
+I'm guessing that you meant to end an alignment here.
+
+! Misplaced \cr.
+<inserted text> \cr 
+    
+l.149 	  }
+        
+I can't figure out why you would want to use a tab mark
+or \cr or \span just now. If something like a right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+! Missing \cr inserted.
+<inserted text> 
+\cr 
+l.149 	  }
+        
+I'm guessing that you meant to end an alignment here.
+
+! Misplaced \cr.
+<inserted text> \cr 
+    
+l.149 	  }
+        
+I can't figure out why you would want to use a tab mark
+or \cr or \span just now. If something like a right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+! Missing \cr inserted.
+<inserted text> 
+\cr 
+l.149 	  }
+        
+I'm guessing that you meant to end an alignment here.
+
+! Misplaced \cr.
+<inserted text> \cr 
+    
+l.149 	  }
+        
+I can't figure out why you would want to use a tab mark
+or \cr or \span just now. If something like a right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+! Missing \cr inserted.
+<inserted text> 
+\cr 
+l.149 	  }
+        
+I'm guessing that you meant to end an alignment here.
+
+! Misplaced \cr.
+<inserted text> \cr 
+    
+l.149 	  }
+        
+I can't figure out why you would want to use a tab mark
+or \cr or \span just now. If something like a right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+! Missing \cr inserted.
+<inserted text> 
+\cr 
+l.149 	  }
+        
+I'm guessing that you meant to end an alignment here.
+
+! Misplaced \cr.
+<inserted text> \cr 
+    
+l.149 	  }
+        
+I can't figure out why you would want to use a tab mark
+or \cr or \span just now. If something like a right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+! Missing \cr inserted.
+<inserted text> 
+\cr 
+l.149 	  }
+        
+I'm guessing that you meant to end an alignment here.
+
+! Misplaced \cr.
+<inserted text> \cr 
+    
+l.149 	  }
+        
+I can't figure out why you would want to use a tab mark
+or \cr or \span just now. If something like a right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+! Missing \cr inserted.
+<inserted text> 
+\cr 
+l.149 	  }
+        
+I'm guessing that you meant to end an alignment here.
+
+! Misplaced \cr.
+<inserted text> \cr 
+    
+l.149 	  }
+        
+I can't figure out why you would want to use a tab mark
+or \cr or \span just now. If something like a right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+! Missing \cr inserted.
+<inserted text> 
+\cr 
+l.149 	  }
+        
+I'm guessing that you meant to end an alignment here.
+
+! Misplaced \cr.
+<inserted text> \cr 
+    
+l.149 	  }
+        
+I can't figure out why you would want to use a tab mark
+or \cr or \span just now. If something like a right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+! Missing \cr inserted.
+<inserted text> 
+\cr 
+l.149 	  }
+        
+I'm guessing that you meant to end an alignment here.
+
+! Misplaced \cr.
+<inserted text> \cr 
+    
+l.149 	  }
+        
+I can't figure out why you would want to use a tab mark
+or \cr or \span just now. If something like a right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+! Missing \cr inserted.
+<inserted text> 
+\cr 
+l.149 	  }
+        
+I'm guessing that you meant to end an alignment here.
+
+! Misplaced \cr.
+<inserted text> \cr 
+    
+l.149 	  }
+        
+I can't figure out why you would want to use a tab mark
+or \cr or \span just now. If something like a right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+! Missing \cr inserted.
+<inserted text> 
+\cr 
+l.149 	  }
+        
+I'm guessing that you meant to end an alignment here.
+
+! Misplaced \cr.
+<inserted text> \cr 
+    
+l.149 	  }
+        
+I can't figure out why you would want to use a tab mark
+or \cr or \span just now. If something like a right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+! Missing \cr inserted.
+<inserted text> 
+\cr 
+l.149 	  }
+        
+I'm guessing that you meant to end an alignment here.
+
+! Misplaced \cr.
+<inserted text> \cr 
+    
+l.149 	  }
+        
+I can't figure out why you would want to use a tab mark
+or \cr or \span just now. If something like a right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+! Missing \cr inserted.
+<inserted text> 
+\cr 
+l.149 	  }
+        
+I'm guessing that you meant to end an alignment here.
+
+! Misplaced \cr.
+<inserted text> \cr 
+    
+l.149 	  }
+        
+I can't figure out why you would want to use a tab mark
+or \cr or \span just now. If something like a right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+! Missing \cr inserted.
+<inserted text> 
+\cr 
+l.149 	  }
+        
+I'm guessing that you meant to end an alignment here.
+
+! Misplaced \cr.
+<inserted text> \cr 
+    
+l.149 	  }
+        
+I can't figure out why you would want to use a tab mark
+or \cr or \span just now. If something like a right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+! Missing \cr inserted.
+<inserted text> 
+\cr 
+l.149 	  }
+        
+I'm guessing that you meant to end an alignment here.
+
+! Misplaced \cr.
+<inserted text> \cr 
+    
+l.149 	  }
+        
+I can't figure out why you would want to use a tab mark
+or \cr or \span just now. If something like a right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+! Missing \cr inserted.
+<inserted text> 
+\cr 
+l.149 	  }
+        
+(That makes 100 errors; please try again.)
 
 Here is how much of LuaTeX's memory you used:
- 26747 strings out of 478285
+ 26763 strings out of 478285
  100000,1977958 words of node,token memory allocated
- 443 words of node memory still in use:
-   3 hlist, 1 vlist, 1 rule, 2 glue, 3 kern, 1 glyph, 5 attribute, 54 glue_spec,
- 5 attribute_list, 2 write nodes
-   avail lists: 1:1,2:1314,3:794,4:502,5:1208,6:97,7:8349,8:1,9:986,10:5,11:578
- 45953 multiletter control sequences out of 65536+600000
+ 19722 words of node memory still in use:
+   208 hlist, 24 vlist, 24 rule, 71 disc, 20 local_par, 2 dir, 16 math, 548 glue
+, 185 kern, 62 penalty, 3 unset, 1051 glyph, 2 align_record, 596 attribute, 58 g
+lue_spec, 596 attribute_list, 6 temp, 1 align_stack, 1 write, 184 pdf_literal, 3
+ pdf_start_link, 3 pdf_end_link, 2 pdf_dest, 3 pdf_action, 163 pdf_colorstack, 1
+ pdf_setmatrix, 1 pdf_save, 1 pdf_restore nodes
+   avail lists: 1:1,2:20,4:3,5:20,6:1,7:1,8:1,9:1,10:5,11:4
+ 45979 multiletter control sequences out of 65536+600000
  70 fonts using 6078855 bytes
- 115i,8n,125p,446b,708s stack positions out of 10000i,1000n,20000p,200000b,200000s
-</usr/share/texlive/texmf-dist/fonts/opentype/public/lm/lmmono9-regular.otf></us
-r/share/texlive/texmf-dist/fonts/opentype/public/fontawesome/FontAwesome.otf></u
-sr/share/texlive/texmf-dist/fonts/opentype/impallari/raleway/Raleway-Bold.otf></
-usr/share/texlive/texmf-dist/fonts/opentype/impallari/raleway/Raleway-Regular.ot
-f>
-Output written on kobee-cv.pdf (2 pages, 78276 bytes).
-
-PDF statistics: 56 PDF objects out of 1000 (max. 8388607)
- 37 compressed objects within 1 object stream
- 5 named destinations out of 1000 (max. 131072)
- 16 words of extra memory for PDF output out of 10000 (max. 100000000)
-
+ 115i,8n,125p,457b,708s stack positions out of 10000i,1000n,20000p,200000b,200000s
+!  ==> Fatal error occurred, no output PDF file produced!
