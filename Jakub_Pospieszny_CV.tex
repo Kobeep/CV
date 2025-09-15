@@ -1,233 +1,249 @@
 \documentclass[9pt]{style/developercv}
 \usepackage{graphicx}
 
-
-\edef \myLocation{\directlua{tex.sprint(os.getenv('LOCATION'))}}
-\edef \myCellPhone{\directlua{tex.sprint(os.getenv('CELL_NUMBER'))}}
-\edef \myEmailLink{\directlua{tex.sprint(os.getenv('EMAIL_LINK'))}}
-\edef \myEmail{\directlua{tex.sprint(os.getenv('EMAIL_DISPLAY'))}}
-\edef \myWebsiteLink{\directlua{tex.sprint(os.getenv('WEBSITE_LINK'))}}
-\edef \myWebsite{\directlua{tex.sprint(os.getenv('WEBSITE_DISPLAY'))}}
-\edef \myLinkedinLink{\directlua{tex.sprint(os.getenv('LINKEDIN_LINK'))}}
-\edef \myLinkedin{\directlua{tex.sprint(os.getenv('LINKEDIN_DISPLAY'))}}
-
 \hypersetup{
-	pdfinfo={
-	Title={Pospieszny: Curriculum Vitae},
-	Subject={Pospieszny: Curriculum Vitae},
-	Keywords={
-		Rust, Yaml,
-		Containers, Javascript, Python,
-		Ansible, CI/CD, Bash
-	},
-	Author={Jakub Pospieszny}
+    pdfinfo={
+    Title={Jakub Pospieszny: Curriculum Vitae},
+    Subject={Jakub Pospieszny: Curriculum Vitae},
+    Keywords={
+        DevOps, Cloud, Azure, Containers, IaC, Ansible, Terraform, Python, Bash, CI/CD
+    },
+    Author={Jakub Pospieszny}
 }}
 
 \begin{document}
 
 %----------------------------------------------------------------------------------------
-%	TITLE AND CONTACT INFORMATION
+%   TITLE AND CONTACT INFORMATION
 %----------------------------------------------------------------------------------------
 
-\begin{minipage}[t]{0.42\textwidth}vspace
-	\vspace{-\baselineskip}
+\begin{minipage}[t]{0.42\textwidth}
+    \vspace{-\baselineskip}
 
-  \colorbox{black}{{\HUGE\textcolor{white}{\textbf{\MakeUppercase{Engineer}}}}}
+    \colorbox{black}{{\HUGE\textcolor{white}{\textbf{\MakeUppercase{Engineer}}}}}
 
-	\colorbox{black}{{\HUGE\textcolor{white}{\textbf{\MakeUppercase{Jakub}}}}}
+    \colorbox{black}{{\HUGE\textcolor{white}{\textbf{\MakeUppercase{Jakub}}}}}
 
-	\colorbox{black}{{\HUGE\textcolor{white}{\textbf{\MakeUppercase{Pospieszny}}}}}
+    \colorbox{black}{{\HUGE\textcolor{white}{\textbf{\MakeUppercase{Pospieszny}}}}}
 
-	\vspace{6pt}
+    \vspace{6pt}
 
 \end{minipage}
 \begin{minipage}[t]{0.40\textwidth}
-	\vspace{-\baselineskip}
+    \vspace{-\baselineskip}
 
-	\icon{MapMarker}{12}{Rumia}\\
-	\icon{Phone}{12}{+48 795 493 833} \\
-	\icon{At}{12}{\href{kuba.pospieszny@gmail.com}{kuba.pospieszny@gmail.com}}\\
-	\icon{Github}{12}{\href{https://github.com/Kobeep}{Kobeep}}\\
-	\icon{Linkedin}{12}{\href{https://linkedin.com/in/jakub-pospieszny-085a632a0/}{Jakub Pospieszny}}\\
+    \icon{MapMarker}{12}{Rumia}\\
+    \icon{Phone}{12}{+48 795 493 833} \\
+    \icon{At}{12}{\href{mailto:kuba.pospieszny@gmail.com}{kuba.pospieszny@gmail.com}}\\
+    \icon{Github}{12}{\href{https://github.com/Kobeep}{Kobeep}}\\
+    \icon{Linkedin}{12}{\href{https://linkedin.com/in/jakub-pospieszny-085a632a0/}{Jakub Pospieszny}}\\
 
 \end{minipage}
 \begin{minipage}[t]{0.15\textwidth}
-	\vspace{-\baselineskip}
-	\includegraphics[scale=0.5]{./img.png}
+    \vspace{-\baselineskip}
+    \includegraphics[scale=0.5]{./img.png}
 \end{minipage}
-
-
 
 \vspace{0.1cm}
 
 %----------------------------------------------------------------------------------------
-%	INTRODUCTION, SKILLS AND TECHNOLOGIES
+%   PROFILE / INTRODUCTION
 %----------------------------------------------------------------------------------------
 
 \cvsect{Who Am I?}
 
-\begin{minipage}[t]{0.4\textwidth} % 40% of the page width for the introduction text
-	\vspace{-\baselineskip} % Required for vertically aligning minipages
-
-	Fueled by a passion for technology, I'm a student at Maritime University in Gdynia,
-	constantly expanding my skillset in computer hardware and becoming familiar with DevOps methodology. I thrive in
-	prioritizing tasks and working independently, and I'm doing my best to develop further.
-
-\end{minipage}
-\hfill % Whitespace between
-\begin{minipage}[t]{0.5\textwidth} % 50% of the page for the skills bar chart
-	\vspace{-\baselineskip} % Required for vertically aligning minipages
-	\begin{barchart}{5.5}
-    \baritem{Docker}{70}
-		\baritem{Bash}{80}
-		\baritem{Ansible}{70}
-		\baritem{IaC}{60}
-		\baritem{CI/CD}{75}
-    \baritem{Azure}{70}
-	\end{barchart}
+\begin{minipage}[t]{1\textwidth}
+    \vspace{-\baselineskip}
+    I am passionate about automating everything I can and building robust, scalable IT infrastructures. I enjoy exploring new technologies, learning modern DevOps and Cloud solutions, and constantly improving both my skills and the environments I manage. I thrive on solving real problems, sharing knowledge, and making daily IT work easier, faster, and more reliable for everyone around me.
 \end{minipage}
 
-\vspace{0.50cm}
+\vspace{0.4cm}
 
 %----------------------------------------------------------------------------------------
-%	TOP QUALITIES
+%   SKILLS + QUALITIES (side by side, fits 100% width)
 %----------------------------------------------------------------------------------------
 
-\begin{minipage}[t]{0.3\textwidth}
-	\vspace{-\baselineskip}
+\begin{minipage}[t]{0.40\textwidth}
+    \vspace{-\baselineskip}
+    \cvsect{Skills}
+    \begin{barchart}{5.5}
+        \baritem{Docker}{70}
+        \baritem{Bash}{80}
+        \baritem{Ansible}{70}
+        \baritem{IaC}{60}
+        \baritem{CI/CD}{75}
+        \baritem{Azure}{70}
+    \end{barchart}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.70\textwidth}
+    \vspace{-\baselineskip}
+    \cvsect{Qualities}
 
-	\cvsect{cooperative}
+    \textbf{Cooperative} \\
+    Sharing is Caring – Knowledge sharing is the most important value to me.\\[0.8em]
 
-	Sharing is Caring - Knowledge sharing is the most important value to me.
+    \textbf{Ownership} \\
+    Following and learning the latest tools in the IT world.\\[0.8em]
 
+    \textbf{Creativity} \\
+    I can see the big picture and constantly seek ways to improve processes and enhance efficiency. As a good team player, I am always eager to share my ideas with others.
 \end{minipage}
-\hfill
-\begin{minipage}[t]{0.3\textwidth}
-	\vspace{-\baselineskip}
-
-	\cvsect{Ownership}
-
-	Following and learning the latest tools in the IT world.
-
-\end{minipage}
-\hfill
-\begin{minipage}[t]{0.3\textwidth}
-	\vspace{-\baselineskip}
-
-	\cvsect{Creativity}
-
-	I can see the big picture and constantly seek ways to improve processes and enhance efficiency. As a good team player, I am always eager to share my ideas with others.
-
-\end{minipage}
-
-
-
-\vspace{0.05cm}
 
 %----------------------------------------------------------------------------------------
-%	EXPERIENCE
+%   EXPERIENCE
 %----------------------------------------------------------------------------------------
 
 \cvsect{Experience}
 
 \begin{entrylist}
-	\entry
-	  {October 2024 -- Present\newline \footnotesize{Junior}}
-		{DevOps Engineer}
-		{SlickCloud}
-		{
-			\texttt{Terraform}\slashsep
-			\texttt{Ansible}\slashsep
-      \texttt{Microsoft Azure}\slashsep
-      \texttt{PERL}\slashsep
-			\texttt{CI/CD Azure Devops&Jenkins}\newline
+    \entry
+      {Oct 2024 -- Present\newline \footnotesize{Junior}}
+        {DevOps Engineer}
+        {SlickCloud}
+        {
+            \texttt{Terraform}\slashsep
+            \texttt{Ansible}\slashsep
+            \texttt{Microsoft Azure}\slashsep
+            \texttt{PERL}\slashsep
+            \texttt{Hashicorp vault}\slashsep
+            \texttt{Splunk}\slashsep
+            \texttt{Perforce}\slashsep
+            \texttt{Github}\slashsep
+            \texttt{CI/CD: Azure DevOps, Jenkins}\newline
 
-      		Responsibilities:\newline
-			- Designed and managed infrastructure as code (IaC) using Terraform and Ansible.\newline
-			- Developed and optimized CI/CD pipelines through Azure DevOps and Jenkins to automate deployment processes.\newline
-			- Automated administrative and deployment tasks, including configuration of testing and production environments.
-	  }
+            Key Achievements:\newline
+            - Built and maintained Infrastructure as Code (IaC) for secure, scalable Azure environments.\newline
+            - Automated deployment pipelines, reducing manual steps and accelerating releases.\newline
+            - Led environment provisioning and configuration automation for test and production.\newline
+            - Introduced improvements to monitoring, security, and cost-optimization.
+      }
+    \entry
+      {May 2020 -- Aug 2020\newline \footnotesize{Intern}}
+        {Web Developer}
+        {MNC Poland Group}
+        {
+            \texttt{HTML}\slashsep
+            \texttt{Javascript}\slashsep
+            \texttt{CSS}\newline
 
-	\entry
-	  {May 2020 -- August 2020\newline \footnotesize{Trainee}}
-		{Web Developer}
-		{MNC Poland Group}
-		{
-			\texttt{HTML}\slashsep
-			\texttt{Javascript}\slashsep
-			\texttt{CSS}\newline
+            - Designed and delivered a fully responsive company website.\newline
+            - Collaborated in a cross-functional team, gaining practical experience in agile web development.
+      }
+    \entry
+      {Apr 2019 -- May 2019\newline \footnotesize{Intern}}
+        {Network Technician (TYGRYS.NET)}
+        {NOWATEL Sp. z o. o.}
+        {
+            \texttt{Fibre optics}\slashsep
+            \texttt{MikroTik}\slashsep
+            \texttt{DNS/DHCP}\newline
 
-			Project:\newline
-			Designing and building a responsive website for the company.
-	  }
-
-	\entry
-	  {April 2019 -- May 2019\newline \footnotesize{Trainee}}
-		{Network Technician (TYGRYS.NET)}
-		{NOWATEL Sp. z o. o.}
-		{
-			\texttt{Welding of fibre optics}\slashsep
-			\texttt{Configuring network devices}\slashsep
-			\texttt{Setting up DNS/DHCP}\newline
-
-			Part of TYGRYS.NET, a company providing top-quality multimedia services in the Rumia area.\newline
-			Responsibilities:\newline
-			- Installing optical fiber cables for customers.\newline
-			- Configuring MikroTik switches/routers.\newline
-			- Setting up network services.
-	  }
+            - Installed and configured fiber optic infrastructure for business and residential customers.\newline
+            - Managed MikroTik devices and key network services.\newline
+            - Supported multimedia and network projects for local clients.
+      }
 \end{entrylist}
 
 %----------------------------------------------------------------------------------------
-%	EDUCATION
+%   EDUCATION
 %----------------------------------------------------------------------------------------
 
 \cvsect{Education}
 
 \begin{entrylist}
-	\entry
-		{2021 -- 2025}
-		{Bachelor of Engineering}
-		{Gdynia University of Maritime}
-		{Electronics and Telecommunications\newline Thesis topic: Automation of the Linux environment in the context of virtualization}
+    \entry
+        {2021 -- 2025}
+        {Bachelor of Engineering}
+        {Gdynia University of Maritime}
+        {Electronics and Telecommunications\newline Thesis: Automation of the Linux environment in the context of virtualization and Web services.}
 \end{entrylist}
 
-\begin{minipage}[t]{0.3\textwidth}
-	\vspace{-\baselineskip}
-	\cvsect{Languages}
-	\textbf{English} - proficient\newline
-	\textbf{Polish} - native
-\end{minipage}
-\hfill
-\begin{minipage}[t]{0.3\textwidth}
-	\vspace{-\baselineskip}
-	\cvsect{Hobbies}
-	Automobiles\newline
-	Sports\newline
-	Technology
-\end{minipage}
-\hfill
-\begin{minipage}[t]{0.3\textwidth}
-	\vspace{-\baselineskip}
-	\cvsect{Freelance}
-	I developed an automated environment for configuring Linux systems as a freelance project.\newline
-	Utilized Ansible for configuration management, Vagrant for virtual machine management, QEMU and Libvirt for emulation and virtualization, as well as Bash and Python for scripting.
-\end{minipage}
+%----------------------------------------------------------------------------------------
+%   KEY PROJECTS
+%----------------------------------------------------------------------------------------
 
+\cvsect{Key Projects (Open Source \& Personal)}
 
+\begin{entrylist}
+    \entry
+        {2023 -- Present}
+        {🔗 \href{https://github.com/mikeeq/ansible-ops-workstation}{ansible-ops-workstation}}
+        {Contributor}
+        {
+            Contributed to an advanced Ansible-based automation toolkit for provisioning and managing developer workstations (Linux/Windows). Focused on playbook optimization, role modularity, and cross-platform compatibility. \newline
+            \textbf{Tools/Tech/Lang:} Ansible, Jinja, Shell, Python, Docker \newline
+        }
+    \entry
+        {2023 -- Present}
+        {🔗 \href{https://github.com/Kobeep/home_infra}{home\_infra} (IaC/DevOps)}
+        {Personal}
+        {
+            Automated home and lab infrastructure from scratch. Created universal playbooks for OS and service provisioning, monitoring, backup, and security hardening. Infrastructure is versioned, reproducible, and easy to extend.\newline
+            \textbf{Tools/Tech/Lang:} Ansible, Jinja, Bash, Jenkins, Docker, K3S\newline
+            \textbf{Infra:} Jenkins, Dashboard(Dashy), HomeAssistant, InfluxDB, ADguard, Grafana
+        }
+    \entry
+        {2023 -- Present}
+        {🔗 \href{https://github.com/Kobeep/Docker_Container_monitor}{Docker\_Container\_monitor} (Go CLI)}
+        {Open Source}
+        {
+            Developed a fast, lightweight CLI tool in Go for real-time monitoring of Docker containers. Enables resource tracking, service health checks and inspect containers over SSH – all from the terminal.\newline
+            \textbf{Tools/Tech/Lang:} GO, Python\newline
+        }
+    \entry
+        {2024}
+        {🔗 \href{https://github.com/Kobeep/Cronify}{Cronify}}
+        {Open Source}
+        {
+            Developed a Python and Shell-based automation tool for managing scheduled tasks (cron) across multiple systems. Simplifies bulk cron job deployment and backup.(YAML)\newline
+            \textbf{Tools/Tech/Lang:} Python, Yaml\newline
+        }
+    \entry
+        {2022 -- 2023}
+        {🔗 \href{https://github.com/kaszebenetes/linux-vm-provisioning-examples}{Linux VM Provisioning Examples}}
+        {Contributor(main creator)}
+        {
+            Developed a project demonstrating two approaches to provisioning QEMU/KVM-based Linux VMs using automation. Focus on reliability, repeatability, and documentation.\newline
+            \textbf{Tools/Tech/Lang:} Ansible, Vagrant, QEMU/Libvirt, Python, Bash\newline
+        }
+\end{entrylist}
 
 %----------------------------------------------------------------------------------------
+%   EXTRA
+%----------------------------------------------------------------------------------------
+
+\begin{minipage}[t]{0.3\textwidth}
+    \vspace{-\baselineskip}
+    \cvsect{Languages}
+    \textbf{English} – proficient\newline
+    \textbf{Polish} – native
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.3\textwidth}
+    \vspace{-\baselineskip}
+    \cvsect{Hobbies}
+    Automobiles, sports, technology, hardware
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.3\textwidth}
+    \vspace{-\baselineskip}
+    \cvsect{Certificates}
+    Network Security - Cisco 2024
+    % Microsoft Azure Fundamentals (2024) - if completed!
+    % Linux Foundation Certified SysAdmin (in progress)
+    % Add any other relevant certificates you obtain
+\end{minipage}
 
 \vspace{1.00cm}
 
 \begin{minipage}[t]{1\textwidth}
-	\footnotesize{I hereby agree to the processing of personal data provided in this document for
-	realising the recruitment process pursuant to the Personal Data Protection Act
-	of 10 May 2018 (Journal of Laws 2018, item 1000) and in agreement with Regulation (EU)
-	2016/679 of the European Parliament and of the Council of 27 April 2016 on the
-	protection of natural persons with regard to the processing of personal data and on
-	the free movement of such data, and repealing Directive 95/46/EC (General Data
-	Protection Regulation).}
+    \footnotesize{I hereby agree to the processing of personal data provided in this document for
+    realising the recruitment process pursuant to the Personal Data Protection Act
+    of 10 May 2018 (Journal of Laws 2018, item 1000) and in agreement with Regulation (EU)
+    2016/679 of the European Parliament and of the Council of 27 April 2016 on the
+    protection of natural persons with regard to the processing of personal data and on
+    the free movement of such data, and repealing Directive 95/46/EC (General Data
+    Protection Regulation).}
 \end{minipage}
 
 \end{document}
