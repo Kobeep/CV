@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.17.0 (TeX Live 2023/Fedora 40)  (format=lualatex 2025.4.9)  15 SEP 2025 13:48
+This is LuaHBTeX, Version 1.17.0 (TeX Live 2023/Fedora 40)  (format=lualatex 2025.4.8)  27 SEP 2025 13:56
  system commands enabled.
 **Jakub_Pospieszny_CV.tex
 (./Jakub_Pospieszny_CV.tex
@@ -1174,72 +1174,72 @@ Underfull \hbox (badness 10000) in paragraph at lines 96--97
  []
 
 LaTeX Font Info:    Font shape `TU/Raleway(0)/m/n' will be
-(Font)              scaled to size 7.0pt on input line 119.
+(Font)              scaled to size 7.0pt on input line 129.
 LaTeX Font Info:    Font shape `TU/Raleway(0)/b/n' will be
-(Font)              scaled to size 7.0pt on input line 119.
+(Font)              scaled to size 7.0pt on input line 129.
 
-Underfull \hbox (badness 10000) in paragraph at lines 119--119
-\TU/lmtt/m/n/9 Terraform \TU/Raleway(0)/m/n/9 / \TU/lmtt/m/n/9 Ansible \TU/Rale
-way(0)/m/n/9 / \TU/lmtt/m/n/9 Microsoft Azure \TU/Raleway(0)/m/n/9 / \TU/lmtt/m
-/n/9 PERL \TU/Raleway(0)/m/n/9 / \TU/lmtt/m/n/9 Hashicorp vault \TU/Raleway(0)/
-m/n/9 /
+Underfull \hbox (badness 10000) in paragraph at lines 129--129
+\TU/lmtt/m/n/9 Microsoft Azure \TU/Raleway(0)/m/n/9 / \TU/lmtt/m/n/9 Terraform 
+\TU/Raleway(0)/m/n/9 / \TU/lmtt/m/n/9 Ansible \TU/Raleway(0)/m/n/9 / \TU/lmtt/m
+/n/9 Perl \TU/Raleway(0)/m/n/9 / \TU/lmtt/m/n/9 Jenkins \TU/Raleway(0)/m/n/9 / 
+\TU/lmtt/m/n/9 Azure
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 119--119
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 131--131
+Underfull \hbox (badness 10000) in paragraph at lines 129--129
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 144--144
+Underfull \hbox (badness 10000) in paragraph at lines 141--141
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 151--152
+Underfull \hbox (badness 10000) in paragraph at lines 154--154
 
  []
 
 [1
 
 {/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}<./img.png>]
-Underfull \hbox (badness 10000) in paragraph at lines 165--166
+Underfull \hbox (badness 10000) in paragraph at lines 161--162
 
  []
 
 
-Underfull \hbox (badness 1087) in paragraph at lines 175--175
+Underfull \hbox (badness 10000) in paragraph at lines 175--176
+
+ []
+
+
+Underfull \hbox (badness 1087) in paragraph at lines 185--185
 \TU/Raleway(0)/m/n/9 Contributed to an ad-vanced Ansible-based au-toma-tion tool
 kit for pro-vi-sion-ing and
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 175--175
+Underfull \hbox (badness 10000) in paragraph at lines 185--185
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 192--192
+Underfull \hbox (badness 10000) in paragraph at lines 202--202
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 200--200
+Underfull \hbox (badness 10000) in paragraph at lines 210--210
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 208--208
+Underfull \hbox (badness 10000) in paragraph at lines 218--218
 
  []
 
 
-Underfull \hbox (badness 3068) in paragraph at lines 224--226
+Underfull \hbox (badness 3068) in paragraph at lines 234--236
 \TU/Raleway(0)/m/n/9 Au-to-mo-biles, sports, tech-nol-ogy,
  []
 
@@ -1261,12 +1261,12 @@ Package rerunfilecheck Info: File `Jakub_Pospieszny_CV.out' has not changed.
 
 Here is how much of LuaTeX's memory you used:
  26768 strings out of 478285
- 100000,1977958 words of node,token memory allocated
+ 125005,1977958 words of node,token memory allocated
  443 words of node memory still in use:
    3 hlist, 1 vlist, 1 rule, 2 glue, 3 kern, 1 glyph, 5 attribute, 54 glue_spec,
  5 attribute_list, 2 write nodes
-   avail lists: 1:1,2:1455,3:948,4:526,5:1296,6:90,7:8801,8:1,9:1021,10:21,11:60
-3
+   avail lists: 1:1,2:1395,3:901,4:492,5:1470,6:78,7:10204,8:1,9:955,10:21,11:74
+7
  45973 multiletter control sequences out of 65536+600000
  70 fonts using 6078855 bytes
  115i,8n,125p,457b,720s stack positions out of 10000i,1000n,20000p,200000b,200000s
@@ -1275,7 +1275,7 @@ r/share/texlive/texmf-dist/fonts/opentype/impallari/raleway/Raleway-Regular.otf>
 </usr/share/texlive/texmf-dist/fonts/opentype/public/fontawesome/FontAwesome.otf
 ></usr/share/texlive/texmf-dist/fonts/opentype/impallari/raleway/Raleway-Bold.ot
 f>
-Output written on Jakub_Pospieszny_CV.pdf (2 pages, 80886 bytes).
+Output written on Jakub_Pospieszny_CV.pdf (2 pages, 81912 bytes).
 
 PDF statistics: 63 PDF objects out of 1000 (max. 8388607)
  44 compressed objects within 1 object stream
