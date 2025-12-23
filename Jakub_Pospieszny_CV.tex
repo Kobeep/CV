@@ -6,7 +6,7 @@
     Title={Jakub Pospieszny: Curriculum Vitae},
     Subject={Jakub Pospieszny: Curriculum Vitae},
     Keywords={
-        DevOps, Cloud, Azure, Containers, IaC, Ansible, Terraform, Python, Bash, CI/CD
+        DevOps, Cloud, Azure, Kubernetes, GitOps, ArgoCD, Containers, IaC, Ansible, Terraform, Go, Python, Bash, CI/CD, Prometheus, Grafana, Oracle Cloud, Disaster Recovery
     },
     Author={Jakub Pospieszny}
 }}
@@ -67,12 +67,13 @@
     \vspace{-\baselineskip}
     \cvsect{Skills}
     \begin{barchart}{5.5}
-        \baritem{Docker}{70}
-        \baritem{Bash}{80}
-        \baritem{Ansible}{70}
-        \baritem{IaC}{60}
+        \baritem{Docker}{75}
+        \baritem{Bash}{85}
+        \baritem{Ansible}{80}
+        \baritem{K8s}{70}
+        \baritem{IaC}{75}
         \baritem{CI/CD}{75}
-        \baritem{Azure}{70}
+        \baritem{Azure}{65}
     \end{barchart}
 \end{minipage}\hfill
 \begin{minipage}[t]{0.70\textwidth}
@@ -85,8 +86,8 @@
     \textbf{Ownership} \\
     Following and learning the latest tools in the IT world.\\[0.1em]
 
-    \textbf{Creativity} \\
-    I can see the big picture and constantly seek ways to improve processes and enhance efficiency. As a good team player, I am always eager to share my ideas with others.
+    \textbf{Open Source Contributor} \\
+    Creating and maintaining public projects used by the DevOps community. Strong believer in knowledge sharing and collaborative development.
 \end{minipage}
 
 %----------------------------------------------------------------------------------------
@@ -97,21 +98,21 @@
 
 \begin{entrylist}
     \entry
-      {Oct 2024 -- Present\newline \footnotesize{Junior}}
+      {Oct 2024 -- Present}
         {DevOps Engineer}
         {SlickCloud}
         {
-        \texttt{Microsoft Azure}\slashsep
-        \texttt{Terraform}\slashsep
-        \texttt{Ansible}\slashsep
-        \texttt{Perl}\slashsep
-        \texttt{Jenkins}\slashsep
-        \texttt{Azure DevOps}\slashsep
-        \texttt{HashiCorp Vault}\slashsep
-        \texttt{Perforce}\slashsep
-        \texttt{GitHub}\slashsep
-        \texttt{Splunk}\slashsep
-        \texttt{Jira}\newline
+            \texttt{Microsoft Azure}\slashsep
+            \texttt{Terraform}\slashsep
+            \texttt{Ansible}\slashsep
+            \texttt{Perl}\slashsep
+            \texttt{HashiCorp Vault}\slashsep
+            \texttt{Splunk}\slashsep
+            \texttt{GitHub}\slashsep
+            \texttt{Perforce}\slashsep
+            \texttt{Jira}\slashsep
+            \texttt{CI/CD: Azure DevOps, Jenkins}\newline
+
         \textbf{Project 1 – Internal Training Infrastructure (Azure)}\newline
         - Automated the provisioning of Azure training environments using Terraform (IaC) and Ansible, significantly reducing setup time and manual effort.\newline
         - Built scalable and secure CI/CD pipelines in Azure DevOps to ensure repeatable and reliable infrastructure deployment.
@@ -131,8 +132,8 @@
             \texttt{HTML}\slashsep
             \texttt{Javascript}\slashsep
             \texttt{CSS}\newline
-            - Designed and delivered a fully responsive company website using HTML, CSS, and JavaScript.\newline
-            - Gained practical experience in agile web development within a cross-functional team.
+
+            - Designed and delivered a fully responsive company website using HTML, CSS, and JavaScript.
       }
     \entry
       {Apr 2019 -- May 2019\newline \footnotesize{Intern}}
@@ -144,8 +145,7 @@
             \texttt{DNS/DHCP}\newline
 
             - Installed and configured fiber optic infrastructure for business and residential customers.\newline
-            - Managed MikroTik devices and key network services.\newline
-            - Supported multimedia and network projects for local clients.
+            - Managed MikroTik devices and key network services.
       }
 \end{entrylist}
 \vspace{2cm}
@@ -170,45 +170,101 @@
 
 \begin{entrylist}
     \entry
-        {2023 -- Present}
-        {🔗 \href{https://github.com/mikeeq/ansible-ops-workstation}{ansible-ops-workstation}}
-        {Contributor}
-        {
-            Contributed to an Ansible toolkit for provisioning developer workstations, focusing on playbook optimization and modularity.\newline
-            \textbf{Tools/Tech/Lang:} Ansible, Jinja, Shell, Python, Docker\newline
-        }
-    \entry
-        {2023 -- Present}
-        {🔗 \href{https://github.com/Kobeep/home_infra}{home\_infra} (IaC/DevOps)}
-        {Personal}
-        {
-            Built a fully automated home lab from scratch using IaC principles. Utilized Ansible for OS provisioning, monitoring, backup, and security hardening.\newline
-            \textbf{Tools/Tech/Lang:} Ansible, Jinja, Bash, Jenkins, Docker, K3S\newline
-            \textbf{Infra:} Jenkins, Dashboard(Dashy), HomeAssistant, InfluxDB, ADguard, Grafana
-        }
-    \entry
-        {2023 -- Present}
-        {🔗 \href{https://github.com/Kobeep/Docker_Container_monitor}{Docker\_Container\_monitor} (Go CLI)}
+        {2025}
+        {\projectlink{https://github.com/Kobeep/K8s-gitops-template}{K8s-gitops-template}}
         {Open Source}
         {
-            Developed a lightweight CLI tool in Go for real-time monitoring of Docker containers, enabling resource tracking and health checks over SSH.\newline
-            \textbf{Tools/Tech/Lang:} GO, Python\newline
+            Production-ready Kubernetes GitOps template with automated multi-cluster setup (dev/prod), full observability stack, and security policies.\newline
+            \techtag{Kubernetes}
+            \techtag{k3d}
+            \techtag{ArgoCD}
+            \techtag{Helm}
+            \techtag{Kustomize}
+            \techtag{Prometheus}
+            \techtag{Grafana}
+            \techtag{Loki}
+            \techtag{Kyverno}
+            \techtag{GitHub Actions}
+        }
+    \entry
+        {2025}
+        {\projectlink{https://github.com/Kobeep/cloud-dr-orchestrator}{cloud-dr-orchestrator}}
+        {Open Source}
+        {
+            Production-grade disaster recovery solution in Go for databases and file systems, leveraging Oracle Cloud Free Tier.\newline
+            \techtag{Go}
+            \techtag{Terraform}
+            \techtag{Oracle Cloud}
+            \techtag{Prometheus}
+            \techtag{Grafana}
+            \techtag{AES-256-GCM}
+            \techtag{PostgreSQL}
+            \techtag{systemd}
+        }
+    \entry
+        {2024 -- 2025}
+        {\projectlink{https://github.com/Kobeep/Docker_Container_monitor}{Docker\_Container\_monitor}}
+        {Open Source}
+        {
+            Lightweight CLI tool in Go for real-time Docker container monitoring with SSH support.\newline
+            \techtag{Go}
+            \techtag{Docker API}
+            \techtag{SSH}
+            \techtag{systemd}
+            \techtag{Python}
         }
     \entry
         {2024}
-        {🔗 \href{https://github.com/Kobeep/Cronify}{Cronify}}
+        {\projectlink{https://github.com/Kobeep/Cronify}{Cronify}}
         {Open Source}
         {
-            Created a Python and Shell-based tool to simplify managing scheduled tasks (cron) across multiple systems via YAML configurations.\newline
-            \textbf{Tools/Tech/Lang:} Python, Yaml\newline
+            Python/Shell tool for managing scheduled tasks across multiple systems via YAML configurations.\newline
+            \techtag{Python}
+            \techtag{YAML}
+            \techtag{Shell}
+            \techtag{croniter}
+            \techtag{Rich}
+        }
+    \entry
+        {2023 -- 2025}
+        {\projectlink{https://github.com/Kobeep/home_infra}{home\_infra} (IaC/DevOps)}
+        {Personal}
+        {
+            Fully automated home lab with GitOps principles using k3d, ArgoCD, and comprehensive monitoring.\newline
+            \techtag{Ansible}
+            \techtag{k3d/K3S}
+            \techtag{ArgoCD}
+            \techtag{Jenkins}
+            \techtag{Docker}
+            \techtag{Prometheus}
+            \techtag{Grafana}
+            \techtag{InfluxDB}
+            \techtag{Home Assistant}
+        }
+    \entry
+        {2023 -- Present}
+        {\projectlink{https://github.com/mikeeq/ansible-ops-workstation}{ansible-ops-workstation}}
+        {Contributor}
+        {
+            Contributed to an Ansible toolkit for provisioning developer workstations, focusing on playbook optimization and modularity.\newline
+            \techtag{Ansible}
+            \techtag{Jinja}
+            \techtag{Shell}
+            \techtag{Python}
+            \techtag{Docker}
         }
     \entry
         {2022 -- 2023}
-        {🔗 \href{https://github.com/kaszebenetes/linux-vm-provisioning-examples}{Linux VM Provisioning Examples}}
+        {\projectlink{https://github.com/kaszebenetes/linux-vm-provisioning-examples}{Linux VM Provisioning Examples}}
         {Contributor (main creator)}
         {
             Developed a project demonstrating automated provisioning of QEMU/KVM-based Linux VMs with a focus on reliability and repeatability.\newline
-            \textbf{Tools/Tech/Lang:} Ansible, Vagrant, QEMU/Libvirt, Python, Bash\newline
+            \techtag{Ansible}
+            \techtag{Vagrant}
+            \techtag{QEMU/Libvirt}
+            \techtag{HAProxy}
+            \techtag{Nginx}
+            \techtag{Bash}
         }
 \end{entrylist}
 
@@ -233,9 +289,6 @@
     \vspace{-\baselineskip}
     \cvsect{Certificates}
     Network Security - Cisco 2024
-    % Microsoft Azure Fundamentals (2024) - if completed!
-    % Linux Foundation Certified SysAdmin (in progress)
-    % Add any other relevant certificates you obtain
 \end{minipage}
 
 \vspace{1.00cm}

@@ -42,6 +42,11 @@
 
 \usepackage{moresize} % Provides more font size commands (\HUGE and \ssmall)
 
+% Define accent color for the CV
+\usepackage{xcolor}
+\definecolor{accentcolor}{HTML}{000000} % Black
+\definecolor{darkaccent}{HTML}{000000} % Black
+
 %----------------------------------------------------------------------------------------
 %	PAGE LAYOUT
 %----------------------------------------------------------------------------------------
@@ -82,14 +87,14 @@
 
 % Command to output an icon in a black square box with text to the right
 \newcommand{\icon}[3]{% The first parameter is the FontAwesome icon name, the second is the box size and the third is the text
-	\vcenteredhbox{\colorbox{black}{\makebox(#2, #2){\textcolor{white}{\large\csname fa#1\endcsname}}}}% Icon and box
+	\vcenteredhbox{\colorbox{accentcolor}{\makebox(#2, #2){\textcolor{white}{\large\csname fa#1\endcsname}}}}% Icon and box
 	\hspace{0.2cm}% Whitespace
 	\vcenteredhbox{\textcolor{black}{#3}}% Text
 }
 
 %----------------------------------------------------------------------------------------
 %	GRAPHICS DEFINITIONS
-%---------------------------------------------------------------------------------------- 
+%----------------------------------------------------------------------------------------
 
 \usepackage{tikz} % Required for creating the plots
 \usetikzlibrary{shapes, backgrounds}
@@ -104,7 +109,7 @@
 
 %----------------------------------------------------------------------------------------
 %	CHARTS
-%---------------------------------------------------------------------------------------- 
+%----------------------------------------------------------------------------------------
 
 \newcounter{barcount}
 
@@ -112,24 +117,24 @@
 \newenvironment{barchart}[1]{ % The only parameter is the maximum bar width, in cm
 	\newcommand{\barwidth}{0.35}
 	\newcommand{\barsep}{0.2}
-	
+
 	% Command to add a bar to the bar chart
 	\newcommand{\baritem}[2]{ % The first argument is the bar label and the second is the percentage the current bar should take up of the total width
 		\pgfmathparse{##2}
 		\let\perc\pgfmathresult
-		
+
 		\pgfmathparse{#1}
 		\let\barsize\pgfmathresult
-		
+
 		\pgfmathparse{\barsize*##2/100}
 		\let\barone\pgfmathresult
-		
+
 		\pgfmathparse{(\barwidth*\thebarcount)+(\barsep*\thebarcount)}
 		\let\barx\pgfmathresult
-		
-		\filldraw[fill=black, draw=none] (0,-\barx) rectangle (\barone,-\barx-\barwidth);
-		
-		\node [label=180:\colorbox{black}{\textcolor{white}{##1}}] at (0,-\barx-0.175) {};
+
+		\filldraw[fill=accentcolor, draw=none] (0,-\barx) rectangle (\barone,-\barx-\barwidth);
+
+		\node [label=180:\colorbox{accentcolor}{\textcolor{white}{##1}}] at (0,-\barx-0.175) {};
 		\addtocounter{barcount}{1}
 	}
 	\begin{tikzpicture}
@@ -144,13 +149,13 @@
 \newcounter{b}
 \newcounter{c}
 
-% Command to output a number of automatically-sized bubbles from a 
+% Command to output a number of automatically-sized bubbles from a
 % string in the format of '<size>/<label>', e.g. \bubbles{5/Eclipse, 6/git, 4/Office, 3/Inkscape, 3/Blender}
 \newcommand{\bubbles}[1]{
 	% Reset counters
 	\setcounter{a}{0}
 	\setcounter{c}{150}
-	
+
 	\begin{tikzpicture}[scale=3]
 		\foreach \p/\t in {#1} {
 			\addtocounter{a}{1}
@@ -172,7 +177,7 @@
 % Command to output section title headings
 \newcommand{\cvsect}[1]{% The only parameter is the section text
 	\vspace{\baselineskip} % Whitespace before the section title
-	\colorbox{black}{\textcolor{white}{\MakeUppercase{\textbf{#1}}}}\\% Section title
+	\colorbox{accentcolor}{\textcolor{white}{\MakeUppercase{\textbf{#1}}}}\\% Section title
 }
 
 %----------------------------------------------------------------------------------------
@@ -205,3 +210,17 @@
 
 % Command to output a separator slash between lists, e.g. '  /  '
 \newcommand{\slashsep}{\hspace{3mm}/\hspace{3mm}}
+
+% Command to output elegant technology tags
+\newcommand{\techtag}[1]{%
+	\tikz[baseline=(tag.base)]\node[anchor=base, draw=accentcolor!60, rounded corners=3pt, inner xsep=4pt, inner ysep=2pt, text height=1.2ex, text depth=.25ex, fill=accentcolor!8] (tag) {\footnotesize\textcolor{accentcolor!80!black}{#1}};%
+}
+
+
+% Command for project link with icon
+\newcommand{\projectlink}[2]{%
+	{\small\faGithub}\hspace{0.15cm}\href{#1}{\textbf{#2}}%
+}
+
+% Elegant divider for separating CV stages
+\newcommand{\cvdivider}{\noindent\makebox[\linewidth]{\rule{0.5\linewidth}{0.4pt}}}
