@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.24.0 (TeX Live 2026)  (format=lualatex 2026.3.8)  12 MAR 2026 14:17
+This is LuaHBTeX, Version 1.24.0 (TeX Live 2026)  (format=lualatex 2026.3.8)  12 MAR 2026 17:24
  restricted system commands enabled.
 **Jakub_Pospieszny_CV.tex
 (./Jakub_Pospieszny_CV.tex
@@ -1401,76 +1401,71 @@ LaTeX Font Info:    Font shape `TU/Raleway(0)/m/n' will be
 LaTeX Font Info:    Font shape `TU/Raleway(0)/b/n' will be
 (Font)              scaled to size 29.86pt on input line 23.
 LaTeX Font Info:    Font shape `TU/Raleway(0)/m/n' will be
-(Font)              scaled to size 10.0pt on input line 35.
+(Font)              scaled to size 10.0pt on input line 33.
 LaTeX Font Info:    External font `cmex7' loaded for size
-(Font)              <6> on input line 35.
+(Font)              <6> on input line 33.
 LaTeX Font Info:    External font `cmex7' loaded for size
-(Font)              <5> on input line 35.
+(Font)              <5> on input line 33.
 
-Underfull \hbox (badness 10000) in paragraph at lines 35--40
+Underfull \hbox (badness 10000) in paragraph at lines 33--38
 
  []
 
-<./img.JPEG, id=10, 803.0pt x 1100.11pt>
+<./img.JPEG, id=10, 1798.72pt x 2238.3625pt>
 File: ./img.JPEG Graphic file (type jpg)
 <use ./img.JPEG>
-Package luatex.def Info: ./img.JPEG  used on input line 44.
-(luatex.def)             Requested size: 88.33026pt x 121.01247pt.
-
-Overfull \hbox (15.77869pt too wide) in paragraph at lines 44--45
-[][] 
- []
-
+Package luatex.def Info: ./img.JPEG  used on input line 42.
+(luatex.def)             Requested size: 71.93654pt x 89.51924pt.
 LaTeX Font Info:    Font shape `TU/Raleway(0)/b/n' will be
-(Font)              scaled to size 9.0pt on input line 53.
+(Font)              scaled to size 9.0pt on input line 51.
 
-Underfull \hbox (badness 10000) in paragraph at lines 53--54
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 68--69
+Underfull \hbox (badness 10000) in paragraph at lines 51--52
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 81--82
+Underfull \hbox (badness 10000) in paragraph at lines 66--67
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 83--85
+Underfull \hbox (badness 10000) in paragraph at lines 79--80
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 86--88
+Underfull \hbox (badness 10000) in paragraph at lines 81--83
 
  []
 
 
-Overfull \hbox (48.36523pt too wide) in paragraph at lines 66--92
+Underfull \hbox (badness 10000) in paragraph at lines 84--86
+
+ []
+
+
+Overfull \hbox (48.36523pt too wide) in paragraph at lines 64--90
 [][] [] 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 97--98
+Underfull \hbox (badness 10000) in paragraph at lines 95--96
 
  []
 
 LaTeX Font Info:    Font shape `TU/Raleway(0)/m/n' will be
-(Font)              scaled to size 7.0pt on input line 125.
+(Font)              scaled to size 7.0pt on input line 123.
 LaTeX Font Info:    Font shape `TU/Raleway(0)/b/n' will be
-(Font)              scaled to size 7.0pt on input line 125.
+(Font)              scaled to size 7.0pt on input line 123.
 
-Underfull \hbox (badness 10000) in paragraph at lines 125--125
+Underfull \hbox (badness 10000) in paragraph at lines 123--123
 \TU/lmtt/m/n/9 RHEL \TU/Raleway(0)/m/n/9 / \TU/lmtt/m/n/9 Docker \TU/Raleway(0)
 /m/n/9 / \TU/lmtt/m/n/9 Ansible \TU/Raleway(0)/m/n/9 / \TU/lmtt/m/n/9 Red Hat An
 sible Platform \TU/Raleway(0)/m/n/9 / \TU/lmtt/m/n/9 HashiCorp Vault
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 125--125
+Underfull \hbox (badness 10000) in paragraph at lines 123--123
 \TU/Raleway(0)/m/n/9 / \TU/lmtt/m/n/9 Jenkins \TU/Raleway(0)/m/n/9 / \TU/lmtt/m
 /n/9 GitHub \TU/Raleway(0)/m/n/9 / \TU/lmtt/m/n/9 Perforce \TU/Raleway(0)/m/n/9
  / \TU/lmtt/m/n/9 Splunk \TU/Raleway(0)/m/n/9 / \TU/lmtt/m/n/9 Kafka \TU/Ralewa
@@ -1479,22 +1474,22 @@ y(0)/m/n/9 / \TU/lmtt/m/n/9 Redis \TU/Raleway(0)/m/n/9 / \TU/lmtt/m/n/9 JVM \TU
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 125--125
+Underfull \hbox (badness 10000) in paragraph at lines 123--123
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 140--140
+Underfull \hbox (badness 10000) in paragraph at lines 138--138
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 153--153
+Underfull \hbox (badness 10000) in paragraph at lines 151--151
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 166--166
+Underfull \hbox (badness 10000) in paragraph at lines 164--164
 
  []
 
@@ -1502,34 +1497,34 @@ ignored: Infinite glue shrinkage found in box being split [1
 
 {/usr/local/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map}<./img.JPE
 G>]
-Underfull \hbox (badness 10000) in paragraph at lines 172--173
+Underfull \hbox (badness 10000) in paragraph at lines 170--171
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 186--187
+Underfull \hbox (badness 10000) in paragraph at lines 184--185
 
  []
 
 LaTeX Font Info:    Font shape `TU/Raleway(0)/b/n' will be
-(Font)              scaled to size 8.0pt on input line 205.
+(Font)              scaled to size 8.0pt on input line 203.
 
 LaTeX Font Warning: Font shape `TU/FontAwesome(0)/b/n' undefined
-(Font)              using `TU/FontAwesome(0)/m/n' instead on input line 205.
+(Font)              using `TU/FontAwesome(0)/m/n' instead on input line 203.
 
 
-Underfull \hbox (badness 1803) in paragraph at lines 205--205
+Underfull \hbox (badness 1803) in paragraph at lines 203--203
 \TU/Raleway(0)/m/n/9 Production-ready Ku-ber-netes Gi-tOps tem-plate with au-to-
 mated multi-cluster setup
  []
 
 
-Underfull \hbox (badness 7291) in paragraph at lines 205--205
+Underfull \hbox (badness 7291) in paragraph at lines 203--203
 [] [] [] [] [] [] [] [] []
  []
 
 
-Underfull \hbox (badness 3364) in paragraph at lines 289--291
+Underfull \hbox (badness 3364) in paragraph at lines 287--289
 \TU/Raleway(0)/m/n/9 Au-to-mo-biles, sports, tech-nol-ogy,
  []
 
@@ -1552,7 +1547,7 @@ Here is how much of LuaTeX's memory you used:
  443 words of node memory still in use:
    3 hlist, 1 vlist, 1 rule, 2 glue, 3 kern, 1 glyph, 5 attribute, 54 glue_spec,
  5 attribute_list, 2 write nodes
-   avail lists: 2:5302,3:3426,4:522,5:1530,6:84,7:10030,8:1,9:1269,10:14,11:726
+   avail lists: 2:5302,3:3426,4:498,5:1593,6:81,7:10183,8:1,9:1269,10:14,11:744
  48381 multiletter control sequences out of 65536+600000
  72 fonts using 8703255 bytes
  117i,12n,122p,457b,888s stack positions out of 10000i,1000n,20000p,200000b,200000s
@@ -1561,9 +1556,9 @@ Here is how much of LuaTeX's memory you used:
 gular.otf></usr/local/texlive/2026/texmf-dist/fonts/opentype/public/fontawesome/
 FontAwesome.otf></usr/local/texlive/2026/texmf-dist/fonts/opentype/impallari/ral
 eway/Raleway-Bold.otf>
-Output written on Jakub_Pospieszny_CV.pdf (2 pages, 174395 bytes).
+Output written on Jakub_Pospieszny_CV.pdf (2 pages, 6142565 bytes).
 
-PDF statistics: 63 PDF objects out of 1000 (max. 8388607)
+PDF statistics: 64 PDF objects out of 1000 (max. 8388607)
  45 compressed objects within 1 object stream
  6 named destinations out of 1000 (max. 1048576)
  16 words of extra memory for PDF output out of 10000 (max. 100000000)
