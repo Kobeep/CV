@@ -23,12 +23,12 @@ in
       # See: https://tex.stackexchange.com/questions/496275/texlive-2019-lualatex-doesnt-compile-document
       # Without export, lualatex fails silently, with exit code '0'
       export TEXMFVAR=$(pwd)
-      lualatex -interaction=nonstopmode kobee-cv.tex
+      lualatex -interaction=nonstopmode Jakub_Pospieszny_CV.tex
     '';
 
     installPhase = ''
       mkdir -p $out
-      cp kobee-cv.log $out
-      cp kobee-cv.pdf $out
+      cp Jakub_Pospieszny_CV.log $out
+      cp Jakub_Pospieszny_CV.pdf $out
     '';
   } // userSecrets)
