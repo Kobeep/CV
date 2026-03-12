@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.24.0 (TeX Live 2026)  (format=lualatex 2026.3.8)  12 MAR 2026 17:24
+This is LuaHBTeX, Version 1.24.0 (TeX Live 2026)  (format=lualatex 2026.3.8)  12 MAR 2026 17:37
  restricted system commands enabled.
 **Jakub_Pospieszny_CV.tex
 (./Jakub_Pospieszny_CV.tex
@@ -1411,11 +1411,16 @@ Underfull \hbox (badness 10000) in paragraph at lines 33--38
 
  []
 
-<./img.JPEG, id=10, 1798.72pt x 2238.3625pt>
+<./img.JPEG, id=10, 483.8075pt x 602.25pt>
 File: ./img.JPEG Graphic file (type jpg)
 <use ./img.JPEG>
 Package luatex.def Info: ./img.JPEG  used on input line 42.
-(luatex.def)             Requested size: 71.93654pt x 89.51924pt.
+(luatex.def)             Requested size: 87.08159pt x 108.40031pt.
+
+Overfull \hbox (14.53001pt too wide) in paragraph at lines 42--43
+[][] 
+ []
+
 LaTeX Font Info:    Font shape `TU/Raleway(0)/b/n' will be
 (Font)              scaled to size 9.0pt on input line 51.
 
@@ -1556,9 +1561,9 @@ Here is how much of LuaTeX's memory you used:
 gular.otf></usr/local/texlive/2026/texmf-dist/fonts/opentype/public/fontawesome/
 FontAwesome.otf></usr/local/texlive/2026/texmf-dist/fonts/opentype/impallari/ral
 eway/Raleway-Bold.otf>
-Output written on Jakub_Pospieszny_CV.pdf (2 pages, 6142565 bytes).
+Output written on Jakub_Pospieszny_CV.pdf (2 pages, 61841 bytes).
 
-PDF statistics: 64 PDF objects out of 1000 (max. 8388607)
+PDF statistics: 63 PDF objects out of 1000 (max. 8388607)
  45 compressed objects within 1 object stream
  6 named destinations out of 1000 (max. 1048576)
  16 words of extra memory for PDF output out of 10000 (max. 100000000)
