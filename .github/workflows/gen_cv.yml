@@ -3,9 +3,10 @@ name: Build LaTeX CV to PDF
 on:
   push:
     branches: [ "main", "master" ]
-  pull_request:
-    branches: [ "main", "master" ]
   workflow_dispatch:
+
+permissions:
+  contents: write
 
 jobs:
   build_latex:
@@ -18,8 +19,19 @@ jobs:
         uses: xu-cheng/latex-action@v3
         with:
           root_file: Jakub_Pospieszny_CV.tex
+          compiler: xelatex
+
       - name: Upload PDF artifact
         uses: actions/upload-artifact@v4
         with:
           name: CV-PDF
           path: Jakub_Pospieszny_CV.pdf
+
+      - name: Upload PDF to Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: latest
+          name: "Latest CV Build"
+          files: Jakub_Pospieszny_CV.pdf
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
